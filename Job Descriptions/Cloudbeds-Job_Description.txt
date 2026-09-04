@@ -7,16 +7,13 @@ At Cloudbeds, we're not just building software, we’re transforming hospitality
 
 Location: Remote 
 
-How You'll Make an Impact:  
-
+How You'll Make an Impact:
 As a Senior Backend Engineer on the Booking Engine squad, you'll implement new architectures, features, and best practices to scale the Cloudbeds platform, contributing to our ongoing move toward a service-oriented architecture using modern SaaS and AWS technologies across the stack. You'll work on systems where correctness, latency, and resilience under load are core to the job, not afterthoughts. Your goal is to deliver an exceptional experience to customers around the world, with quality, performance, and scalability top of mind.
 
 Our Booking Engine Team:
-
 This role is part of the Booking Engine Squad, the team behind the guest-facing reservation experience that powers direct bookings for tens of thousands of Cloudbeds properties worldwide. Direct bookings are one of the most valuable channels we can win for a property, and we're constantly building new and innovative ways to help them capture that demand, from richer customization to entirely new booking experiences. It sits on the revenue-critical path, so speed, reliability, and getting the details right directly shape whether a guest completes a booking. It's one of our highest-leverage products, and if you want to own real software used around the world, this is a great team to build on.
 
 What You Bring to the Team:
-
 Design and implement features and improvements in PHP
 Design and build the APIs and integrations the booking flow depends on
 Model and evolve the data behind availability, pricing, and reservations
@@ -28,8 +25,8 @@ Collaborate with cross-functional teams to plan, build, and ship high-quality fe
 Mentor team members through pair programming and code reviews
 Re-architect and refactor existing systems, and help design the long-term vision for our technology and component architectures
 Advocate for engineering best practices, quality, and test automation across our code and processes
-What Sets You Up for Success:
 
+What Sets You Up for Success:
 5+ years of PHP web application software engineering experience
 Expert knowledge of relational databases, indexing, and searching technologies
 Experience with API-driven design and development
@@ -41,8 +38,8 @@ Strong communication, teamwork, and collaboration, with a real sense of ownershi
 Passionate about agile practices and continuous improvement
 Business-level English fluency, verbal and written
 Experience identifying and improving application performance
-Bonus Skills to Stand Out:
 
+Bonus Skills to Stand Out:
 Experience with PHP frameworks (Laravel or Symfony)
 Experience with cloud infrastructure and containerization (Docker, Kubernetes, AWS)
 Experience designing and building microservices
