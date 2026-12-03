@@ -3,3 +3,7 @@ applications/
 __pycache__/
 .DS_Store
 *.docx~
+
+# Local backups and packaged skills
+archive/
+dist/
