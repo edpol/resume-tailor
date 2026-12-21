@@ -4,7 +4,7 @@
 
 ## AWS Lambda Cost Reduction (2024–Present)
 - Built Python-based AWS Lambda functions triggered by EventBridge to automatically start and stop EC2 instances on a defined schedule
-- Reduced EC2 runtime from 168 hours/week to 40 hours/week — a 76% reduction in compute costs
+- Reduced EC2 runtime from 168 hours/week to 45 hours/week — a 73% reduction in compute costs
 - Replaced a manual process of remembering to shut down servers
 
 ## Questionnaire & Vitamin Order System (2024–Present)

@@ -108,7 +108,7 @@ const doc = new Document({
       // ── Highlights ────────────────────────────────────────────────────────
       sectionHeader("HIGHLIGHTS"),
       bullet("Built production REST APIs in PHP/Laravel across payment processing (Braintree), third-party SOAP integrations, and custom order fulfillment workflows, delivering customer-facing features end-to-end across multiple production systems."),
-      bullet("Cut infrastructure costs 76% by engineering Python/AWS Lambda automations triggered by EventBridge, reducing EC2 instance runtime from 168 to 40 hours per week."),
+      bullet("Cut infrastructure costs 73% by engineering Python/AWS Lambda automations triggered by EventBridge, reducing EC2 instance runtime from 168 to 45 hours per week."),
       bullet("Delivered a Laravel lead management platform that boosted subscription revenue by 50%, automating partner FTP data ingestion through to email campaign execution with zero manual intervention."),
       bullet("Maintained production-quality PHP on high-stakes applications using GitLab CI/CD pipelines, PHPUnit automated test suites, and Docker-based environments, serving military and government agency clients."),
       bullet("Optimized MySQL performance through indexing and query restructuring on high-traffic lead upload and commission reporting utilities, supporting external travel agency partners at scale."),
@@ -118,7 +118,7 @@ const doc = new Document({
 
       // MDR 2024-Present
       ...jobHeader("Senior Software Engineer", "Medical Doctors Research", "07/2024 – Present"),
-      bullet("Developed Python-based AWS Lambda functions triggered by EventBridge to automatically start and stop EC2 instances on a schedule, reducing EC2 runtime from 168 to 40 hours per week — a 76% reduction in instance costs."),
+      bullet("Developed Python-based AWS Lambda functions triggered by EventBridge to automatically start and stop EC2 instances on a schedule, reducing EC2 runtime from 168 to 45 hours per week — a 73% reduction in instance costs."),
       bullet("Built a questionnaire utility in PHP/Laravel/MySQL with RESTful APIs enabling processing of custom vitamin orders."),
       bullet("Integrated website questionnaire with Blister Packaging Machine to automate custom orders."),
       bullet("Created an automated order fulfillment system with web-based file upload functionality to bulk update shipping dates and tracking numbers in an AWS-hosted MSSQL database."),

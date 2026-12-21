@@ -147,7 +147,7 @@ def generate_highlights(matches, job_desc_text):
     """Generate 4-5 tailored highlight bullet points"""
     highlight_ideas = [
         {
-            'text': 'Designed and deployed cloud-native systems on AWS (Lambda, EC2, EventBridge), reducing infrastructure costs by 76% through intelligent automation and systems architecture.',
+            'text': 'Designed and deployed cloud-native systems on AWS (Lambda, EC2, EventBridge), reducing infrastructure costs by 73% through intelligent automation and systems architecture.',
             'match_score': 5,
             'source': 'Medical Doctors Research - AWS work'
         },

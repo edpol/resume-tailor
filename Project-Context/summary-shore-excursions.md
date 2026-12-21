@@ -31,6 +31,7 @@
 
 ## Tettra AI Bot
 - Configured and trained Tettra's AI knowledge bot to handle common employee inquiries, reducing manager interruptions
+- Fed company documentation into the bot, ran test queries against it, then went back and curated the information given to the bot based on the results
 
 ## Docker / Nginx Development Environment
 - Set up Docker-based local development environment with Nginx and SSL for the team, standardizing dev/prod parity
